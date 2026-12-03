@@ -7,7 +7,7 @@
 
 <div align="center">
   
-  **`AI & Data Engineer`**
+  **`Master Student @FSU Jena | Aspiring Data Engineer`**
   
 </div>
 
