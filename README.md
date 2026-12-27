@@ -46,9 +46,6 @@
 ![Apache Airflow](https://img.shields.io/badge/apache%20airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/apache%20spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-<img width="2400" height="2381" alt="Go to Tech stack" src="https://github.com/user-attachments/assets/bfc0614a-3092-4817-b7a5-278c3b21a0af" />
-
-
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="28" height="28" alt="💻">  Featured Repositories
 <div align="center">
 <table>
