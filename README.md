@@ -1,4 +1,4 @@
-<img width="1480" height="1154" alt="tech-stack" src="https://github.com/user-attachments/assets/aaab2cda-b709-4630-b7ae-79d2d6972f9c" /><img src="https://capsule-render.vercel.app/api?type=waving&color=39FF14&height=200&section=header" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=39FF14&height=200&section=header" width="100%">
 
 <img
     align="center"
@@ -37,14 +37,7 @@
 ---
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="28" height="28" alt="🛠️">  Tech Stack</h1>
-![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=database&logoColor=white)
-![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Power BI](https://img.shields.io/badge/power%20bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/tableau-1B4F72?style=for-the-badge&logo=tableau&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/apache%20airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/apache%20spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+<img width="1480" height="1154" alt="tech-stack" src="https://github.com/user-attachments/assets/aaab2cda-b709-4630-b7ae-79d2d6972f9c" />
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="28" height="28" alt="💻">  Featured Repositories
 <div align="center">
